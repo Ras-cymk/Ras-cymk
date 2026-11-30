@@ -1,6 +1,4 @@
-
-<!-- HEADER -->
-<div align="center">
+<img src="Vestil.jpg" alt="Russ Brian B. Vestil" width="150" align="center">
 
 # 👋 Hey there, I'm Russ Brian B. Vestil
 
@@ -12,7 +10,7 @@
 
 </div>
 
-<!-- ABOUT ME -->
+
 ## 🚀 About Me
 
 Hello! I'm **Russ Brian B. Vestil**, an IT student at **New Era University** with an interest in programming, database management, and computer technology.
