@@ -1,4 +1,4 @@
-<img src="Vestil.jpg" alt="Russ Brian B. Vestil" width="150" align="center">
+<img src="Vestil.jpg" alt="Russ Brian B. Vestil" width="150">
 
 # 👋 Hey there, I'm Russ Brian B. Vestil
 
