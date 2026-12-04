@@ -71,8 +71,9 @@ I'm passionate about learning new technologies, solving problems, and continuous
 <a href="https://www.linkedin.com/in/russ-brian-vestil-a0b988449">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
 </a>
-<a href="mailto:russbrianv@gmail.com">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=russbrianv@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Gmail-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 </a>
 </p>
 
